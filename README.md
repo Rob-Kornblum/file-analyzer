@@ -53,7 +53,11 @@ Other options (see --help for all):
 
 ### 4) View the results
 
-Charts (PNG images) will be saved in the `output` folder. Each chart shows the most common words and phrases found in your text files.
+Charts (PNG images) will be saved in the `output` folder. Each run creates two files:
+- `filename_top20_words_output_v<version>.png` — top 20 single words (1grams)
+- `filename_top20_word_combos_output_v<version>.png` — top 20 word pairs (2grams)
+
+The `<version>` number increments with each run, so all previous results are kept for reference.
 
 ## Troubleshooting
 
